@@ -5,7 +5,6 @@ const Home = ({
   desktopBanner = "/final-home-banner.png",
   mobileBanner = "/new-mobile.png",
 }) => {
-
   // Same WhatsApp Number as Header
   const whatsappUrl =
     "https://wa.me/919643300035?text=" +
