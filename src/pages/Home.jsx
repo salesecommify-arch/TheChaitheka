@@ -5,6 +5,14 @@ const Home = ({
   desktopBanner = "/final-home-banner.png",
   mobileBanner = "/new-mobile.png",
 }) => {
+
+  // Same WhatsApp Number as Header
+  const whatsappUrl =
+    "https://wa.me/919643300035?text=" +
+    encodeURIComponent(
+      "Hi The Chai Theka Team! I am interested in starting a Chai Theka franchise. Please share the investment details, franchise process, and available locations."
+    );
+
   return (
     <>
       <style>{`
@@ -19,6 +27,8 @@ const Home = ({
           background-repeat: no-repeat;
           aspect-ratio: 1900 / 800;
           overflow: hidden;
+          cursor: pointer;
+          text-decoration: none;
         }
 
         .hero-overlay {
@@ -202,40 +212,19 @@ const Home = ({
         }
       `}</style>
 
-      <section
+      <a
+        href={whatsappUrl}
         className="home-hero"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Apply for The Chai Theka Franchise on WhatsApp"
         style={{
           "--desktop-banner": `url("${desktopBanner}")`,
           "--mobile-banner": `url("${mobileBanner}")`,
         }}
       >
-        {/* <div className="hero-overlay"></div>
-
-        <div className="hero-container">
-          <div className="hero-content">
-            <h1>
-              Become a
-              <br />
-              <span>The Chai Theka</span>
-              <br />
-              Store Owner
-            </h1>
-
-            <p>
-              Established 2017
-              <span>•</span>
-              Scalable Format
-              <span>•</span>
-              Complete Franchise Support
-            </p>
-
-            <a href="/franchise" className="hero-btn">
-              Apply Now
-              <span>→</span>
-            </a>
-          </div>
-        </div> */}
-      </section>
+        {/* Banner content can be added here */}
+      </a>
     </>
   );
 };
